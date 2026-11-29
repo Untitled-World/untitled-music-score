@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-music-score",
+  "kind": "music_score",
+  "mode": "child",
+  "childManaged": false,
+  "keyType": "bundle-name",
+  "urlTemplate": "https://untitled-world.github.io/untitled-music-score/{path}",
+  "deliveryBaseUrl": "https://untitled-world.github.io/untitled-music-score/",
+  "status": "ready"
+}
